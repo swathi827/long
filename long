@@ -1,0 +1,40 @@
+Task 2: ADC & I2C Protocol Interfacing
+
+Project Title
+
+Temperature Sensor Reading and LCD Display
+
+Objective
+
+To read temperature values using an LM35 temperature sensor and display the temperature on a 16x2 LCD using I2C communication.
+
+Components Required
+
+1. Arduino Uno
+2. LM35 Temperature Sensor
+3. 16x2 I2C LCD Display
+4. Breadboard
+5. Jumper Wires
+
+Working Principle
+
+The LM35 sensor measures temperature and produces an analog voltage.
+
+The Arduino ADC converts the analog voltage into a digital value.
+
+The I2C communication protocol sends the temperature reading to the LCD display.
+
+Applications
+
+- Temperature monitoring systems
+- Home automation
+- Environmental monitoring
+- Electronic measurement systems
+
+Expected Output
+
+The LCD displays the current temperature in degrees Celsius.
+
+Conclusion
+
+This project demonstrates ADC conversion and I2C communication using Arduino Uno, an LM35 temperature sensor, and an LCD display.
